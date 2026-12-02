@@ -41,7 +41,7 @@ zstd = "0.13.3"
 regex = "1.12.2"
 alloy-trie = "=0.9.8"
 
- zisk-sdk = { git = "https://github.com/0xPolygonHermez/zisk.git", branch = "pre-develop-1.5.0-alpha" }
+zisk-sdk = { git = "https://github.com/0xPolygonHermez/zisk.git", branch = "pre-develop-1.5.0-alpha" }
 # crates.io dependency
 # zisk-sdk = "1.5.0-alpha"
 # Local development
