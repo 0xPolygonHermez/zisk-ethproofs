@@ -120,6 +120,9 @@ pub(crate) async fn process_inputs_from_rpc(app_state: &mut AppState) -> Result<
                 }
             };
 
+            // TEMPORARY (branch input-2gb, ZisK release test 5.4): prepend the extra frame.
+            let zisk_stdin = prepend_extra_frame(zisk_stdin);
+
             let input_time = start_time.elapsed().as_millis();
             total_input_time += input_time;
             input_count += 1;
@@ -276,4 +279,41 @@ pub(crate) async fn process_inputs_from_folder(app_state: &mut AppState) -> Resu
     }
 
     Ok(())
+}
+
+// TEMPORARY (branch input-2gb, ZisK release test 5.4): every block input from RPC gets an extra
+// first frame of EXTRA_FRAME_MB MB of deterministic u64 values, value(i) = i * GOLDEN mod 2^64,
+// that the zec-reth guest of zisk-eth-client (branch input-2gb) checks before validating the
+// block. With the block the input is over 1 GB: ZisK must be built with `input_2gb`.
+const EXTRA_FRAME_MB: usize = 1100;
+const GOLDEN: u64 = 0x9E37_79B9_7F4A_7C15;
+
+/// The extra frame data, built once.
+fn extra_frame() -> &'static [u8] {
+    static FRAME: std::sync::OnceLock<Vec<u8>> = std::sync::OnceLock::new();
+    FRAME.get_or_init(|| {
+        let n = EXTRA_FRAME_MB << 17; // MB -> number of u64
+        let mut buf = Vec::with_capacity(n * 8);
+        for i in 0..n as u64 {
+            buf.extend_from_slice(&i.wrapping_mul(GOLDEN).to_le_bytes());
+        }
+        info!("Extra input frame for test 5.4 built: {} MB", EXTRA_FRAME_MB);
+        buf
+    })
+}
+
+/// A new stdin with the extra frame first, then the frames of `stdin` (u64 LE length + data,
+/// padded to 8 bytes).
+fn prepend_extra_frame(stdin: ZiskStdin) -> ZiskStdin {
+    let out = ZiskStdin::new();
+    out.write_slice(extra_frame());
+    let data = stdin.read_data();
+    let mut pos = 0;
+    while pos + 8 <= data.len() {
+        let len = u64::from_le_bytes(data[pos..pos + 8].try_into().unwrap()) as usize;
+        let start = pos + 8;
+        out.write_slice(&data[start..start + len]);
+        pos = start + len + (8 - (8 + len) % 8) % 8;
+    }
+    out
 }
