@@ -1976,7 +1976,7 @@ dependencies = [
  "bitflags 2.13.2",
  "cexpr",
  "clang-sys",
- "itertools 0.11.0",
+ "itertools 0.13.0",
  "log",
  "prettyplease",
  "proc-macro2",
@@ -2553,7 +2553,7 @@ version = "3.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "faf9468729b8cbcea668e36183cb69d317348c2e08e994829fb56ebfdfbaac34"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3883,7 +3883,7 @@ dependencies = [
 
 [[package]]
 name = "ethproofs-client"
-version = "0.14.0"
+version = "0.15.0"
 dependencies = [
  "alloy-provider 1.8.3",
  "alloy-trie",
@@ -4740,7 +4740,7 @@ dependencies = [
 [[package]]
 name = "guest-common"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "zisk-zkvm-interface",
 ]
@@ -4748,7 +4748,7 @@ dependencies = [
 [[package]]
 name = "guest-ethrex"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "anyhow",
  "bincode",
@@ -4768,7 +4768,7 @@ dependencies = [
 [[package]]
 name = "guest-reth"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "alloy-consensus 2.7.0",
  "alloy-primitives",
@@ -4783,7 +4783,7 @@ dependencies = [
 [[package]]
 name = "guest-ziskethone"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "blake3",
  "cmake",
@@ -5467,7 +5467,7 @@ dependencies = [
 [[package]]
 name = "input"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "clap",
  "input-core",
@@ -5479,7 +5479,7 @@ dependencies = [
 [[package]]
 name = "input-core"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5493,7 +5493,7 @@ dependencies = [
 [[package]]
 name = "input-ethrex"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5511,7 +5511,7 @@ dependencies = [
 [[package]]
 name = "input-reth"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "alloy-consensus 2.7.0",
  "alloy-eips 2.7.0",
@@ -5544,7 +5544,7 @@ dependencies = [
 [[package]]
 name = "input-ziskethone"
 version = "0.15.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -7090,7 +7090,8 @@ dependencies = [
 [[package]]
 name = "pil-info"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7171cd955aaf059cc7858aa8e7a73d25e4662f849a941caace9e698f008293d6"
 dependencies = [
  "indexmap 2.14.2",
  "num-bigint",
@@ -7104,7 +7105,8 @@ dependencies = [
 [[package]]
 name = "pil2-pilout"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bff0e8b9341e9eb92d02d420ffab616b7fb674a77bc04730554704d362bf7853"
 dependencies = [
  "bytes",
  "prost 0.13.5",
@@ -7115,7 +7117,8 @@ dependencies = [
 [[package]]
 name = "pil2-stark-recurser"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "79dec50ee50ee62edf185397d88716cac1358a4b806647df22ea89484a8d2583"
 dependencies = [
  "anyhow",
  "num-bigint",
@@ -7131,7 +7134,8 @@ dependencies = [
 [[package]]
 name = "pil2-stark-setup"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4a50425cd1bc853aaee7ebbcbb444bdd504f38e322f394da6c1176c0139d6f00"
 dependencies = [
  "anyhow",
  "clap",
@@ -7160,7 +7164,8 @@ dependencies = [
 [[package]]
 name = "pil2-std-lib"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "165e411370282ff42d1c5befe217aadc7aad4bf6023a8b3e96ef331aef1aa09f"
 dependencies = [
  "colored",
  "proofman-common",
@@ -7179,7 +7184,8 @@ dependencies = [
 [[package]]
 name = "pilfflonk-setup"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "84b3c93c29a40fee19e6dad359a45fad8e212e970c48238edb9fc154591cbbea"
 dependencies = [
  "anyhow",
  "num-bigint",
@@ -7198,7 +7204,8 @@ dependencies = [
 [[package]]
 name = "pilfflonk-wrap-witness"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f3601eda2ca2316eb1054a49b939cfeb9af456e89b03904867759a1f1ee61057"
 dependencies = [
  "cc",
  "proofman-common",
@@ -7462,7 +7469,8 @@ dependencies = [
 [[package]]
 name = "proofman"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6dc1dc94fe3dbf3c8cb831b42b1f8e46f1f88f96cb4889683048260434f851b0"
 dependencies = [
  "bincode",
  "blake3",
@@ -7497,7 +7505,8 @@ dependencies = [
 [[package]]
 name = "proofman-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2e23b04b2b2cdb88b1b5e600763d1d5df6b2359d3932252f10838c1eee2fd60f"
 dependencies = [
  "borsh",
  "colored",
@@ -7529,7 +7538,8 @@ dependencies = [
 [[package]]
 name = "proofman-curves"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f20fecd0544e12698b5319a982b900b7f48a0a570c09beb75c4fbf8161127352"
 dependencies = [
  "proofman-fields",
 ]
@@ -7537,7 +7547,8 @@ dependencies = [
 [[package]]
 name = "proofman-exps-codegen"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d911403e8dd6df47f5e1f894f21d8f9a4cd11a6e976c6caea49c4e8207ba9c31"
 dependencies = [
  "anyhow",
  "num-bigint",
@@ -7552,7 +7563,8 @@ dependencies = [
 [[package]]
 name = "proofman-fields"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dd5e7dd5495c5f18ef1f61b91e1b22d34b03cebd84786cd2ad28b969b7038e04"
 dependencies = [
  "blake3",
  "cfg-if",
@@ -7564,7 +7576,8 @@ dependencies = [
 [[package]]
 name = "proofman-hints"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "24cb5f806e129b9402d7fbd7be54edef308fea0bbfed0c7242179893807620cc"
 dependencies = [
  "itoa",
  "proofman-common",
@@ -7576,7 +7589,8 @@ dependencies = [
 [[package]]
 name = "proofman-macros"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5d6b82c24f177dae013c3d2fc06e3764ffeb0f80ef48c0b588b0c4a07e27e4d8"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -7586,7 +7600,8 @@ dependencies = [
 [[package]]
 name = "proofman-pilfflonk"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b66e9c6431edefb60374d694913ce4aafc5c45a38a0e8c5a971041f3e381c86a"
 dependencies = [
  "libloading",
  "num-bigint",
@@ -7602,7 +7617,8 @@ dependencies = [
 [[package]]
 name = "proofman-starks-lib-c"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cc06450c57f3727fdb1c6f3ab74d99df90c0e1b224d7a5ccfd26b21fd9a8a0bd"
 dependencies = [
  "crossbeam-channel",
  "proofman-starks-src",
@@ -7611,12 +7627,14 @@ dependencies = [
 [[package]]
 name = "proofman-starks-src"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6b3a473c9a5bce61db4154f6472209ffeedda3dc66ed318aa83bdabd76105610"
 
 [[package]]
 name = "proofman-util"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1dec5213e6b23961ffaf7906b3ab6cb3f6d333f7f1b673f0028e595b9c87b822"
 dependencies = [
  "colored",
  "sysinfo 0.35.2",
@@ -7625,7 +7643,8 @@ dependencies = [
 [[package]]
 name = "proofman-verifier"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1ad5bd1811ea78e27e503049b0cdbed0ae8336c57825ecd4e3e61010792d5d51"
 dependencies = [
  "bincode",
  "num-traits",
@@ -7637,7 +7656,8 @@ dependencies = [
 [[package]]
 name = "proofman-witness"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/pil2-proofman.git?branch=pre-develop-1.5.0-alpha#e8bcfb2a4d25a0ac476d1f554cb25cbfea1b9567"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "113dccd66db7aa953b9fbb37dafd5a934c66c3e9abc84bea148549ed69fb01b7"
 dependencies = [
  "libloading",
  "proofman-common",
@@ -7687,7 +7707,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "be769465445e8c1474e9c5dac2018218498557af32d9ed057325ec9a41ae81bf"
 dependencies = [
  "heck",
- "itertools 0.11.0",
+ "itertools 0.14.0",
  "log",
  "multimap",
  "once_cell",
@@ -7707,7 +7727,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "03da047801ff44bb6a4d407d4860c05fd70bb81714e6b2f3812603d5b145b042"
 dependencies = [
  "heck",
- "itertools 0.11.0",
+ "itertools 0.14.0",
  "log",
  "multimap",
  "petgraph 0.8.3",
@@ -7728,7 +7748,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8a56d757972c98b346a9b766e3f02746cde6dd1cd1d1d563472929fdd74bec4d"
 dependencies = [
  "anyhow",
- "itertools 0.11.0",
+ "itertools 0.14.0",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -7741,7 +7761,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b570b25f7617e43d59005d0990ccb79e950a423952cea19671b7a876da390adf"
 dependencies = [
  "anyhow",
- "itertools 0.11.0",
+ "itertools 0.14.0",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -7847,7 +7867,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls 0.23.46",
- "socket2 0.5.10",
+ "socket2 0.6.5",
  "thiserror 2.0.21",
  "tokio",
  "tracing",
@@ -7888,7 +7908,7 @@ dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.5.10",
+ "socket2 0.6.5",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -8997,7 +9017,7 @@ checksum = "48fd7bd8a6377e15ad9d42a8ec25371b94ddc67abe7c8b9127bec79bebaaae18"
 [[package]]
 name = "rust-input-gen"
 version = "0.1.0"
-source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#ab97664581c574ed4929c2bd3e224a64a3605d05"
+source = "git+https://github.com/0xPolygonHermez/zisk-eth-client.git?branch=develop-0.15.0#b4a0a8b608ac2bf8e4f5b26e07bb17d0893e03d7"
 dependencies = [
  "alloy",
  "anyhow",
@@ -11656,7 +11676,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -12307,7 +12327,8 @@ dependencies = [
 [[package]]
 name = "zisk-asm"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e9a8a2c5d417f6359456f4125d103b80d4b0c82f659ab69992b225b5bec81132"
 dependencies = [
  "zisk-core",
 ]
@@ -12315,7 +12336,8 @@ dependencies = [
 [[package]]
 name = "zisk-asm-runner"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "24c3f82ed2654a4ad6ba610e95db0fd3c0d7cebd92004a011e21063b63e5b171"
 dependencies = [
  "anyhow",
  "libc",
@@ -12334,7 +12356,8 @@ dependencies = [
 [[package]]
 name = "zisk-build"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "46bc9ed47740840a880261e19468d1862dbb9739b97600bfd0b987b0854f0ce9"
 dependencies = [
  "anyhow",
  "blake3",
@@ -12351,12 +12374,14 @@ dependencies = [
 [[package]]
 name = "zisk-circuit"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2785f2ac989161c2e7ac90b9ea57d81524b28bf37e047d4db9e066538400beda"
 
 [[package]]
 name = "zisk-cluster-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "787acea7a1479da5624618c05a94dc89579323970b4348e8e01275c815230c20"
 dependencies = [
  "anyhow",
  "borsh",
@@ -12376,7 +12401,8 @@ dependencies = [
 [[package]]
 name = "zisk-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "66fb4067cddc2c2129d6e2a7f68578978ee921c7a28bb270d51ae8c158eaa2ed"
 dependencies = [
  "alloy-sol-types",
  "bincode",
@@ -12406,7 +12432,8 @@ dependencies = [
 [[package]]
 name = "zisk-coordinator-api"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9fa7592389512e0a179b988e1bf6b0d00dc8717a1ea6b9d4767fc30d3719ed60"
 dependencies = [
  "anyhow",
  "chrono",
@@ -12422,7 +12449,8 @@ dependencies = [
 [[package]]
 name = "zisk-coordinator-client"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "07f4ffb2ec9c742cd6289e5a566337b06957b66ef15a924b3c54de02c52a3649"
 dependencies = [
  "anyhow",
  "bytes",
@@ -12438,7 +12466,8 @@ dependencies = [
 [[package]]
 name = "zisk-core"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "50e7bca9f73f3d4f30ad076b202d1bb17459f1542f60d42886aa53d1cf28386b"
 dependencies = [
  "elf",
  "paste",
@@ -12454,17 +12483,20 @@ dependencies = [
 [[package]]
 name = "zisk-cuda-build"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "22fbb051c3df904e1ed77ccd9dbb7ba1ec74e3c0c5fb690233a22691fdce36a4"
 
 [[package]]
 name = "zisk-definitions"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c5663f9bd4e56e3ce408aea73fe21a22a59ba9df7a078f69a8241da91f035463"
 
 [[package]]
 name = "zisk-executor"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9a46d98fb70ccad8148a563ab993dd7321202d31049432da86667973596d9581"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -12511,7 +12543,8 @@ dependencies = [
 [[package]]
 name = "zisk-gpu-witness"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b9516cd2c942639f4d498db612a68dfc759c4e7ee39108c8ad4f94dea19a156e"
 dependencies = [
  "paste",
 ]
@@ -12519,12 +12552,14 @@ dependencies = [
 [[package]]
 name = "zisk-lib-c"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2031811fc95a201c4b719e1df665391a593293356e76b811f940d02f47e879d2"
 
 [[package]]
 name = "zisk-pil"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c74c5d1e432d3497182d19afe0baf4458c5b121123ef6099a9e0275679c480ed"
 dependencies = [
  "proofman-common",
  "proofman-fields",
@@ -12536,7 +12571,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-arith-eq"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "25d12e7de52c94730d8bf9ee56a705a4a3325a42a2eda01f85498df43681e134"
 dependencies = [
  "ark-bn254 0.5.0",
  "ark-ff 0.5.0",
@@ -12566,7 +12602,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-arith-eq-384"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6e18d228291de4246c530cbda7ba21a49acbfee950c809e6ca8c57cf419958fc"
 dependencies = [
  "ark-bls12-381 0.5.0",
  "ark-ff 0.5.0",
@@ -12592,7 +12629,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-big-int"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7c7b59c7afb55a8e468eb03f171a31040e9ad7fa1847597456093d1224f2396d"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12610,7 +12648,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-blake2"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c6e41ce104a42ed8bf46be2300502a287ae19fca878442341be444b8827e0a2b"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12627,7 +12666,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-blake3"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "454e8070ddfc884792a81d100f67e326173afa26f4f20a4891dfc7ed7480df02"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12644,7 +12684,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "81b8a9bf37869fd7f7fb9d694477fee2a5a9bf3eba4a11617794892089b2fc7a"
 dependencies = [
  "pil2-std-lib",
  "proofman-fields",
@@ -12658,7 +12699,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-dma"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "445460c4225082a063bae50af1d9a2ece27ebf6a50faa90d016a0ccf8385a04b"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12676,7 +12718,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-evm"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e66e72021ced29a7d94117d098fcefc322fa5f591ce36bebba1f0fda06588c36"
 dependencies = [
  "clap",
  "pil2-std-lib",
@@ -12692,7 +12735,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-helpers"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4e70a26113bf77c3d6eb2b3e5136564011f0b8efb86e317919c82213d3c3dfa0"
 dependencies = [
  "ark-bls12-381 0.5.0",
  "ark-bn254 0.5.0",
@@ -12711,7 +12755,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-hints"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b01e98427f6129aa6534a3f399ef4575db2b7448ac75aeffb7c3f390dcf45049"
 dependencies = [
  "anyhow",
  "borsh",
@@ -12726,7 +12771,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-keccakf"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a9f7bdd998a909155b940eec27f3443c98af21622d732b3606003bb10d07d362"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12748,7 +12794,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-poseidon"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5ae1c4ba9b13d1dffc6ec943d31a188d1fa0aefac54acae96ea5b349e051e9c0"
 dependencies = [
  "paste",
  "pil2-std-lib",
@@ -12767,7 +12814,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-sha256f"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b8bb643633b8da7adb17361ad917038965340c66aa501407d148e45187599dbb"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12784,7 +12832,8 @@ dependencies = [
 [[package]]
 name = "zisk-precomp-twisted-edwards"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2246d7c809c00f7b7324306aa18b020fafc88b31d6706e2675bb6ac3ddf2c8c7"
 dependencies = [
  "ark-bn254 0.5.0",
  "ark-ff 0.5.0",
@@ -12810,7 +12859,8 @@ dependencies = [
 [[package]]
 name = "zisk-program-macros"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1b3abd6d6ab37926600e48a0326951ce8d681cc6cfe40248bacdf0e679383224"
 dependencies = [
  "blake3",
  "proc-macro-crate",
@@ -12822,7 +12872,8 @@ dependencies = [
 [[package]]
 name = "zisk-prover-backend"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3dbb8ff61c00fe7f0a7ff456096b73808bccd9bab7dac970b592e6d8868c9380"
 dependencies = [
  "alloy-sol-types",
  "anyhow",
@@ -12855,7 +12906,8 @@ dependencies = [
 [[package]]
 name = "zisk-recurser"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d81c84768c55323fa89bbbb6c531243c8665358c304a1f24bbe84418494977af"
 dependencies = [
  "anyhow",
  "blake3",
@@ -12877,7 +12929,8 @@ dependencies = [
 [[package]]
 name = "zisk-riscv"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8163bfcc4ec33adccae1ac49a08028d85a81e68ec4775cca5489666129ce40cc"
 dependencies = [
  "elf",
  "zisk-asm",
@@ -12888,7 +12941,8 @@ dependencies = [
 [[package]]
 name = "zisk-rom-setup"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a7ddeee8fb5e66ad8dbcdd928f3404ad0861288d9a0b92f2fa4622f1de5e708f"
 dependencies = [
  "anyhow",
  "blake3",
@@ -12905,7 +12959,8 @@ dependencies = [
 [[package]]
 name = "zisk-sdk"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "30fce3cdc6f873e3fc56815d2753cc143e8c0d50400991d9c45c0c0874c96d8a"
 dependencies = [
  "bincode",
  "proofman",
@@ -12932,7 +12987,8 @@ dependencies = [
 [[package]]
 name = "zisk-setup"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1145e10638a93eac60056f532385768da1a94e42cc1067df35416d16d57dad20"
 dependencies = [
  "serde_json",
 ]
@@ -12940,7 +12996,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-arith"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bc462f79e6fde1600ef83c3278e7786dad20d703b6a1a9ec8ec855f8973ea83d"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12957,7 +13014,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-binary"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c6c31e90282f59ee4bb9c199e05386061ec31febe7d1cd5b0c61710995ddbd80"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -12974,7 +13032,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-frequent-ops"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a02724546af375188a640308f7ddf36f033a1530e98e940f530f1e9d71717856"
 dependencies = [
  "clap",
  "proofman-common",
@@ -12986,7 +13045,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-main"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "434a6b5f8ffff6825a50e94a7110db91cd1ab904af45d3b3eaad969385798dfa"
 dependencies = [
  "pil2-std-lib",
  "proofman-common",
@@ -13004,7 +13064,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-mem"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "db51c51b61ea0532af4fa4daa0b303b613261516ce10ffa853235c7e25dbc8dc"
 dependencies = [
  "env",
  "pil2-std-lib",
@@ -13023,7 +13084,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-mem-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "820b8080fe35c50c2e569d8b4d00fe40c547020adcc0c4aab40dd61b7d82bad4"
 dependencies = [
  "clap",
  "proofman-fields",
@@ -13038,7 +13100,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-mem-planner"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "06a4b297a903efd7d6d331d53ba0e4c81ef5f7584691906b10908d42afd3f850"
 dependencies = [
  "proofman-fields",
  "proofman-util",
@@ -13053,7 +13116,8 @@ dependencies = [
 [[package]]
 name = "zisk-sm-rom"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2efb7b83ed2e833fcc535cfa867661dfadf02b6173beb10eddae78dd7443060a"
 dependencies = [
  "proofman-common",
  "proofman-fields",
@@ -13071,7 +13135,8 @@ dependencies = [
 [[package]]
 name = "zisk-stream"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "38ad5744abeb6cd3655dedbf5632852754bdf7c5737e1af4e48c640e952842da"
 dependencies = [
  "libc",
  "quinn",
@@ -13085,7 +13150,8 @@ dependencies = [
 [[package]]
 name = "zisk-transpiler-common"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "99fe78364b622f3697f3637d2ea5d6fae013f095b8e656da5fd026fc8ee413c5"
 dependencies = [
  "zisk-core",
  "zisk-riscv",
@@ -13095,7 +13161,8 @@ dependencies = [
 [[package]]
 name = "zisk-transpiler-wasm"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4a667f822270ba443550bb4fd18a49b0b6433bf5d60fa66f7be10168ed8b7b15"
 dependencies = [
  "wasmparser",
  "zisk-asm",
@@ -13107,7 +13174,8 @@ dependencies = [
 [[package]]
 name = "zisk-verifier"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "51c147b240c4c4e94fee8f560400d564f1eb12a3cfd16f4707c7138f5a18381d"
 dependencies = [
  "proofman-fields",
  "proofman-verifier",
@@ -13116,7 +13184,8 @@ dependencies = [
 [[package]]
 name = "zisk-zkvm-interface"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0747ddb36d0941a40ba4972b463660bddc8b0b703b803821cbf48f195fb42751"
 dependencies = [
  "bindgen",
 ]
@@ -13124,7 +13193,8 @@ dependencies = [
 [[package]]
 name = "ziskemu"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d3d15f19779b463f51d3a80749d9446d8363607ddc053d2eac76e33d91dd0004"
 dependencies = [
  "clap",
  "flate2",
@@ -13155,7 +13225,8 @@ dependencies = [
 [[package]]
 name = "ziskos"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "88f991a801072ec01d26da493fe5983449038541fe61c0d11db737152148f5a4"
 dependencies = [
  "anyhow",
  "ark-bn254 0.5.0",
@@ -13195,7 +13266,8 @@ dependencies = [
 [[package]]
 name = "ziskos-hints"
 version = "1.5.0-alpha"
-source = "git+https://github.com/0xPolygonHermez/zisk.git?branch=pre-develop-1.5.0-alpha#bcc7cee8abae3137116a38ac5c50afda487db375"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cc707a4bce53d42c04dbce336a39c0b7958e6592e39693a612bc64afb779960f"
 dependencies = [
  "anyhow",
  "bincode",
