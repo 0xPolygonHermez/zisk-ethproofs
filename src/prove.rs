@@ -285,13 +285,11 @@ async fn process_proof_success(
         proving_time_ms as u64,
     );
 
-    // Get the raw proof bytes. SNARK proofs (Plonk/Pilfflonk) carry their serialized bytes
+    // Get the raw proof bytes. SNARK (pilfflonk) proofs carry their serialized bytes
     // directly, while STARK (VadcopFinal/VadcopFinalMinimal) proofs are stored as u64 field
     // elements. The match is exhaustive on purpose so new proof body variants fail to compile
     let proof_bytes = match &result.get_proof().body {
-        ProofBody::Plonk { proof_bytes, .. } | ProofBody::Pilfflonk { proof_bytes, .. } => {
-            proof_bytes.clone()
-        }
+        ProofBody::Pilfflonk { proof_bytes, .. } => proof_bytes.clone(),
         ProofBody::Vadcop { .. } => match result.get_proof_u64() {
             Ok(bytes) => {
                 // Convert Vec<u64> to Vec<u8> (little-endian)
